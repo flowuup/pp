@@ -1,0 +1,5 @@
+{
+  "name": "vkusno-pwa",
+  "private": true,
+  "scripts": { "dev": "node dev.js" }
+}
